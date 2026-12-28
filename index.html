@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pressione">
+<meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10141b" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Fotografa il misuratore e tieni il diario della tua pressione. Gratis, i dati restano sul telefono.">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Pressione</title>
+  <script type="module" crossorigin src="./assets/index-CC0zwi9F.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C1Zo2QZ2.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+<body>
+<div id="app"></div>
+<nav id="tabs" aria-label="Sezioni"></nav>
+<div id="velo" data-act="chiudi"></div>
+<section id="foglio" role="dialog" aria-modal="true" aria-label="Dettaglio" tabindex="-1"></section>
+<div id="avviso" role="status"></div>
+<input type="file" id="scatta" accept="image/*" capture="environment" hidden>
+<input type="file" id="scegli" accept="image/*" multiple hidden>
+<input type="file" id="ripristina" accept="application/json,.json" hidden>
+</body>
+</html>
